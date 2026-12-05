@@ -1,0 +1,40 @@
+Сайт site.ru
+sftp
+сервер 10.111.0.11 
+пользователь sftp-login
+пароль sftp-password
+
+БД mysql + PhpMyAdmin
+http://pma.site.ru 
+сервер БД 22.222.0.22 порт 3333
+База данных mysql-name
+пользователь mysql-login
+пароль mysql-password
+
+админка
+логин cms-login
+пароль cms-password
+
+-----
+
+Сайт site2.ru
+sftp
+сервер 10.111.0.11 
+пользователь sftp-login2
+пароль sftp-password2
+
+БД mysql + PhpMyAdmin
+http://pma.site.ru 
+сервер БД 22.222.0.22 порт 3333
+База данных mysql-name2
+пользователь mysql-login2
+пароль mysql-password2
+
+админка
+логин cms-login2
+пароль cms-password2
+
+
+-----
+
+
