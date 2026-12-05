@@ -46,6 +46,11 @@ https://github.com/rama-oi/jaiba
 cargo install jaiba
 ```
 
+```
+   python3  filezilla-4-tideftp.py
+```
+
+
 ### TideFTP
 
 https://github.com/allisonhere/TideFTP
