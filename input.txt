@@ -34,7 +34,6 @@ http://pma.site.ru
 логин cms-login2
 пароль cms-password2
 
-
 -----
 
 

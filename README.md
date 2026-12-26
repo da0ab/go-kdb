@@ -2,7 +2,6 @@
 KeePass database generation script
 
 
-
 ```pip install pykeepass
 ```
 
@@ -57,5 +56,11 @@ https://github.com/allisonhere/TideFTP
 
 ```
 curl -fsSL https://raw.githubusercontent.com/allisonhere/TideFTP/main/install.sh | sh
+```
+
+### FileZilla
+
+```
+python go-filezilla.py input.txt sitemanager.xm
 ```
 
